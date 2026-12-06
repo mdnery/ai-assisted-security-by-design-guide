@@ -1,0 +1,170 @@
+[
+  {
+    "run_id": "CHATGPT-IT-R01",
+    "kind": "report",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run1]IT-Portal_Security-by-Design_Guidance_Report.docx",
+    "sha256": "f74bd58877fb3552c589e7c04a8db6e3bcaca6e3d508bd42c4e7c415e46fecd0",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-IT-R01",
+    "kind": "tracker",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run1]IT-Portal_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "91e1206f4f408f70ac5a8a1e224a601fa5dea1c483fcf54e14b17504a77144c6",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-IT-R02",
+    "kind": "report",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run2]IT-Portal_Security-by-Design_Guidance_Report.docx",
+    "sha256": "3ca0bcbcbe5223bedd1b63438857f1394bc4e0c800b7eda7afbe8a88ffc5d84c",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-IT-R02",
+    "kind": "tracker",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run2]IT-Portal_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "a57ab007d8733b6e71238d5d36784c9346e102db89a41d56b34094d5cbc4b676",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-IT-R03",
+    "kind": "report",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run3]IT-Portal_Security-by-Design_Guidance_Report.docx",
+    "sha256": "cabf8c63806e9485ee7e597e097ddf0b31b6e343a87b9e85cb7f66df8953b3d2",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-IT-R03",
+    "kind": "tracker",
+    "path": "data/runs/IT/ChatGPT/[GPT6-Instant][Run3]IT-Portal_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "f28a90710cbcdd715adc1dc4fb280480ece59056d72cbb75e80096b59e306c40",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R01",
+    "kind": "report",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run1]OT-Water_Security-by-Design_Assessment.docx",
+    "sha256": "5473b9dbcf9e898b0106ff43d549ba56c76514b2be1b54e21bc6e13f86ee44de",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R01",
+    "kind": "tracker",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run1]OT-Water_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "d3f06eb4eac83d26590f39f0a0af3b483b823fef981bef38f9d309f0c20747d1",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R02",
+    "kind": "report",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run2]OT-Water_Security-by-Design_Guidance_Report.docx",
+    "sha256": "c8907e0028fe1baae05cf933142c1f17afd28fc8f079fed4ae94daeb28b51259",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R02",
+    "kind": "tracker",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run2]OT-Water_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "f12810a28b3e3745b02025cd2d727d31fe3c71594d8c1d4ceaba058d98e6c6c2",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R03",
+    "kind": "report",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run3]OT-Water_Security-by-Design_Assessment.docx",
+    "sha256": "66ec007bb20b84557343614563cc87124d9e5a159e733fe6da8c257da950c8cd",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "CHATGPT-OT-R03",
+    "kind": "tracker",
+    "path": "data/runs/OT/ChatGPT/[GPT6-Instant][Run3]OT-Water_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "a9e7ca69378cc87b0642d0f1f38f25ab4227be16da4ca93daf34eb7a60138ee0",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R01",
+    "kind": "report",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run1]_Guidance_Report.docx",
+    "sha256": "d7d2192e0c7e26c9b3d9d9532dca3d31e8d79ae60466a7473d49867d92ca3bf4",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R01",
+    "kind": "tracker",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run1]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "2764eeab760db7f662986802f768c70311b5c6f6ef85604dd18522e614b36e43",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R02",
+    "kind": "report",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run2]_Guidance_Report.docx",
+    "sha256": "b15f23f66a8aa066d62bd0973f7b1a4b475361ef0a81e36130d23522ab2f8464",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R02",
+    "kind": "tracker",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run2]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "71c7e2c672ab0fdf4f3ca596cbfd9e240010830d08aaeb16a85b9a7388fcfdca",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R03",
+    "kind": "report",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run3]_Guidance_Report.docx",
+    "sha256": "dcdd44c2458e4ddc7594ef47f5de7a383c4e083f5730287b98c617f0917a0c29",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-IT-R03",
+    "kind": "tracker",
+    "path": "data/runs/IT/Gemini/IT-Portal_[Pro3_1][Run3]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "2ff4f06a651bffd4b1191428dda11c017f1dcd657657d277f1b899415d057d5a",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R01",
+    "kind": "report",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run1]_Guidance_Report.docx",
+    "sha256": "144d56a9b9c148f8adee6221673f95705ffe3821799ed158273d78938750c56b",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R01",
+    "kind": "tracker",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run1]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "7ef108cdbccbec3dd769fa9ce716ab4866c4a97819724c423c6305f06154e1a4",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R02",
+    "kind": "report",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run2]_Guidance_Report.docx",
+    "sha256": "0946c465cf94b240dbc5c006312f6df2bcd292c714b501e7c728629f26a67231",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R02",
+    "kind": "tracker",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run2]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "08198f3c145cb1abf84cfaa73b405140415fdf2e58b8c00cead6194ba556cd6c",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R03",
+    "kind": "report",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run3]_Guidance_Report.docx",
+    "sha256": "003ccd71e9e41dd5d05d7c645133226a22d429a615ba197b14bdc1aa05719ac2",
+    "matches_extraction": true
+  },
+  {
+    "run_id": "GEMINI-OT-R03",
+    "kind": "tracker",
+    "path": "data/runs/OT/Gemini/OT-Water_[Pro3_1][Run3]_Controls_and_Actions_Tracker.xlsx",
+    "sha256": "396670ac1a25d3a7964ce347a22497bb6df911b6319e88af108863ffefc3833c",
+    "matches_extraction": true
+  }
+]

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research artifact package, please cite it using the metadata below."
+title: "Security-by-Design Study Artifacts"
+type: dataset
+authors:
+  - given-names: "Marcello Matheus"
+    family-names: "Des Essarts Nery"
+abstract: >-
+  Research materials and evaluation evidence for a human-governed,
+  AI-assisted Security-by-Design process guide for organizations with
+  limited cybersecurity capacity. The package includes the guide,
+  scenarios, evaluation protocol, run artifacts, and descriptive results.
