@@ -1,4 +1,4 @@
-# Security-by-Design Study Artifacts
+# AI-Assisted Security-by-Design Process Guide for Organizations with Limited Cybersecurity Capacity Study Artifacts
 
 This repository contains the study materials and evidence for a human-governed, AI-assisted Security-by-Design process guide for organizations with limited cybersecurity capacity. Manuscript drafts and private working notes are excluded.
 
